@@ -1,0 +1,20 @@
+<html>
+    <body>
+        <p>Enter a age and click OK</p>
+        <input id="i1" type="number" min="80" required>
+        <button onclick="f1()">OK</button>
+        <p id="i2"></p>
+        <script>
+            function f1() {
+                var x=document.getElementById("i1");
+                if (!x.checkValidity()) {
+                    document.getElementById("i2").innerHTML = x.validationMassage;
+                }
+                else {
+                    document.getElementById("i2").innerHTML = "Input OK"
+                }
+
+            }
+        </script>
+    </body>
+</html>
